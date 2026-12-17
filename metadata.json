@@ -1,0 +1,8 @@
+{
+  "name": "Resort Villa Valrosa",
+  "description": "Website oficial institucional e comercial do Resort Villa Valrosa — Alojamento de charme, gastronomia de autor e reservas diretas pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
